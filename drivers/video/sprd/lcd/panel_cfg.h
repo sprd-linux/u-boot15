@@ -29,6 +29,7 @@ extern struct panel_driver nt35597_boe_driver;
 extern struct panel_driver nt35597_fpga_driver;
 extern struct panel_driver jd9161_xxx_driver;
 extern struct panel_driver jd9366d_truly_driver;
+extern struct panel_driver jd9365_htt_driver;
 extern struct panel_driver lt9611_driver;
 extern struct panel_driver rm67191_edo_driver;
 extern struct panel_driver r61350_truly_driver;
@@ -123,6 +124,12 @@ static struct panel_cfg supported_panel[] = {
 	{
 		.lcd_id = 0x9366,
 		.drv = &jd9366d_truly_driver,
+	},
+#endif
+#ifdef CONFIG_LCD_JD9365_HTT_MIPI_HD
+	{
+		.lcd_id = 0x9365,
+		.drv = &jd9365_htt_driver,
 	},
 #endif
 #ifdef CONFIG_LCD_LT9611_MIPI_FHD
