@@ -1,0 +1,18 @@
+if TARGET_A631W_1H10
+
+config SYS_BOARD
+	default "a631w_1h10"
+
+config SYS_VENDOR
+	default "spreadtrum"
+
+config SYS_SOC
+	default "pike2"
+
+config SYS_CONFIG_NAME
+	default "a631w_1h10"
+
+config SYS_TEXT_BASE
+	default 0x9f000000
+
+endif
